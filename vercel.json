@@ -2,5 +2,11 @@
   "env": {
     "NEXT_PUBLIC_SUPABASE_URL": "https://brtuilvoqhoqcuqvdbge.supabase.co",
     "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJydHVpbHZvcWhvcWN1cXZkYmdlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY0Mzg4ODksImV4cCI6MjA5MjAxNDg4OX0.nWCj1CMFvWmIXLdFxeg0Q2T2lxKTjWF3Cfn5uNX4hGM"
+  },
+  "build": {
+    "env": {
+      "NEXT_PUBLIC_SUPABASE_URL": "https://brtuilvoqhoqcuqvdbge.supabase.co",
+      "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJydHVpbHZvcWhvcWN1cXZkYmdlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY0Mzg4ODksImV4cCI6MjA5MjAxNDg4OX0.nWCj1CMFvWmIXLdFxeg0Q2T2lxKTjWF3Cfn5uNX4hGM"
+    }
   }
 }
